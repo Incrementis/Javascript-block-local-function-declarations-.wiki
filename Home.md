@@ -64,5 +64,11 @@ var innerFunction = outerFunction;
 This should be self-explanatory(if not please Email me and I will try to take time to write an explanation).
 
 ## Content
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
+![ERROR: No image found!](https://github.com/Incrementis/block-local-function-declarations-/blob/master/wiki_images/Figure1.JPG)
 
-STILL IN WORK!!
+The program has two buttons:
+
+* "_WORKING_" shows how it should be done 
+
+* "_BROKEN_" shows a possible bug which incorrect implementation could cause
