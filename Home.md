@@ -65,6 +65,8 @@ This should be self-explanatory(if not please Email me and I will try to take ti
 
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
+
+
 ![ERROR: No image found!](https://github.com/Incrementis/block-local-function-declarations-/blob/master/wiki_images/Figure1.JPG)
 
 The program has two buttons:
