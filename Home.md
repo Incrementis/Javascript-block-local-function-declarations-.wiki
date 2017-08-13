@@ -28,10 +28,34 @@ console.log(outerFunction());	//Outputs "Outer function"
 
 In addition, redefining a function within a block(e.g. within a _**if**_ statement) should not work like expected in other languages, because Javascript does not support _**block scoping**_ ([NOT COMPLETELY TRUE](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Statements/let)). 
 
-A solution to the example above could be as follows:
+The problem in this example is that the first definition of _**outerFunction**_ once redefined, could not be used within _**anotherFunction**_. This could lead to flawed behaviour of a system.
+
+To prevent this, a solution could be as follows:
 
 ```javascript
+function outerFunction()
+{
+	return "Outer function";
+}
 
+
+
+function anotherFunction()
+{
+	var innerFunction = outerFunction;
+	
+	//Redefining
+	innerFunction = function()
+	{
+		return "Redefined function";
+	}
+	
+	console.log(innerFunction());//Outputs "Redefined function"
+	console.log(outerFunction());//Outputs "Outer function"
+}
+
+
+anotherFunction();				
 ```
 
 STILL IN WORK!!
