@@ -28,7 +28,7 @@ console.log(outerFunction());	//Outputs "Outer function"
 
 In addition, redefining a function within a block(e.g. within a _**if**_ statement) should not work like expected in other languages, because Javascript does not support _**block scoping**_ ([NOT COMPLETELY TRUE](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Statements/let)). 
 
-A solution to the example above could be like as follows:
+A solution to the example above could be as follows:
 
 ```javascript
 
