@@ -61,7 +61,7 @@ The essential change in the code seen above is
 ```javascript
 var innerFunction = outerFunction;
 ```
-This should be self-explanatory.
+This should be self-explanatory(if not please Email me and I will try to take time to write an explanation).
 
 ## Content
 
