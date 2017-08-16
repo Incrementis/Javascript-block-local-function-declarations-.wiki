@@ -74,3 +74,5 @@ The program has two buttons:
 * "_WORKING_" shows how it should be done 
 
 * "_BROKEN_" shows a possible bug which incorrect implementation could cause
+
+Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
