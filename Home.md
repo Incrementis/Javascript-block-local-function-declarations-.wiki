@@ -1,5 +1,9 @@
 # Welcome to the Javascript-block-local-function-declarations- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 In Javascript, it should be possible to redefine a function whithin an another function. It is important to know that the new defined function should only be usable within the scope of that function which contains the new definition.
 For a better understanding an example shall follow:
 
