@@ -2,6 +2,9 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-recursive-function-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-function-eval-/wiki)
 ***
 
 In Javascript, it should be possible to redefine a function whithin an another function. It is important to know that the new defined function should only be usable within the scope of that function which contains the new definition.
