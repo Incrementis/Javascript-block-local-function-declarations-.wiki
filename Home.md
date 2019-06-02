@@ -68,7 +68,7 @@ The essential change in the code seen above is
 ```javascript
 var innerFunction = outerFunction;
 ```
-This should be self-explanatory(if not please Email me and I will try to take time to write an explanation).
+This should be self-explanatory.
 
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
